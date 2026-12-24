@@ -1,0 +1,445 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Mridul Paradkar — AI/ML Portfolio</title>
+  <meta name="description" content="Portfolio of Mridul Paradkar — AI/ML, research, software and applied projects." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Instrument+Serif:ital@0;1&family=Noto+Sans+Devanagari:wght@400;500&family=Noto+Sans+Kannada:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="page-loader" aria-hidden="true"><div class="loader-mark">MP<span>.</span></div><div class="loader-line"><i></i></div></div>
+  <div class="noise"></div>
+  <div class="chapter-indicator" aria-hidden="true">
+    <span class="chapter-dot"></span>
+    <span class="chapter-label">INTRO</span>
+  </div>
+
+  <header class="site-header">
+    <a class="brand" href="#top">MP<span>.</span></a>
+    <nav>
+      <a href="#work">Work</a>
+      <a href="#internship">Internship</a>
+      <a href="#experience">Experience</a>
+      <a href="#about">About</a>
+      <a class="nav-cta" href="#contact">Contact ↗</a>
+    </nav>
+  </header>
+
+  <main id="top">
+    <section class="hero story-section" data-chapter="INTRO">
+      <div class="hero-copy">
+        <div class="eyebrow">AI / ML · SOFTWARE · RESEARCH</div>
+        <h1>
+          I build practical<br>
+          <span>AI systems</span> that solve<br>
+          real problems.
+        </h1>
+        <div class="hero-bottom">
+          <p>
+            I’m <strong>Mridul Paradkar</strong>, a Computer Science student working across
+            machine learning, intelligent systems, applied research and product prototypes.
+          </p>
+          <a class="circle-link" href="#work" aria-label="See selected work"><span>↓</span></a>
+        </div>
+      </div>
+      <aside class="hero-profile" aria-label="Profile photo of Mridul Paradkar">
+        <div class="profile-frame">
+          <img src="mridul-profile.jpeg" alt="Mridul Paradkar" />
+          <div class="profile-stamp">MUMBAI · INDIA<br>BUILDING / LEARNING / SHIPPING</div>
+        </div>
+        <div class="profile-caption"><span>Computer Science · AI/ML</span><span>2026</span></div>
+      </aside>
+    </section>
+
+
+    <section class="self-transition story-section" data-chapter="ABOUT">
+      <div class="self-kicker">A little context before the projects.</div>
+      <div class="self-transition-grid">
+        <div class="self-statement">
+          <span class="micro-label">THIS IS HOW I WORK</span>
+          <h2>I learn by turning <em>ideas</em> into things people can actually use.</h2>
+        </div>
+        <div class="self-facts">
+          <p><span>01</span> Computer Science student focused on AI/ML.</p>
+          <p><span>02</span> Applied AI, intelligent systems and research interest me most.</p>
+          <p><span>03</span> Hackathons push me to turn concepts into working prototypes quickly.</p>
+          <p><span>04</span> I also take on coordination, event and community roles beyond technical work.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="ticker" aria-label="Areas of work">
+      <div class="ticker-track">
+        <span>AI/ML</span><i>✦</i><span>Edge AI</span><i>✦</i><span>LLM Systems</span><i>✦</i>
+        <span>Computer Vision</span><i>✦</i><span>NLP</span><i>✦</i><span>Hackathons</span><i>✦</i>
+        <span>AI/ML</span><i>✦</i><span>Edge AI</span><i>✦</i><span>LLM Systems</span><i>✦</i>
+      </div>
+    </section>
+
+    <section class="section story-section" id="work" data-chapter="WORK">
+      <div class="section-heading">
+        <span>01</span>
+        <h2>Selected work</h2>
+        <p>A few projects I’d rather explain properly than hide inside a wall of cards.</p>
+      </div>
+
+      <article class="project feature">
+        <div class="project-number">01</div>
+        <div class="project-copy">
+          <div class="meta">
+            <span>VOICE INTERFACE</span><span>MULTILINGUAL</span><span>LIVELIHOOD TECH</span>
+          </div>
+          <h3>Kelasa Mitra</h3>
+          <p class="project-lead">
+            A voice-first job and skill-gap guide for Bengaluru’s informal workforce, built around one
+            constraint: the user may not be able to type, may not read English, and may only have a phone.
+          </p>
+          <div class="project-details">
+            <p><strong>Voice-first interface</strong><br>Job search by speaking or typing one sentence in English, Hindi or Kannada, using the Web Speech API in a React 19 / TypeScript frontend.</p>
+            <p><strong>Matching engine</strong><br>A five-endpoint FastAPI backend with rule-based ranking and skill-gap logic that tells the user what they’re missing, not just what they don’t qualify for.</p>
+            <p><strong>Agent layer</strong><br>An IBM watsonx Orchestrate agent with three Python tools, behind a server-side REST proxy with a 20s timeout, fallback and per-IP rate limiting, keeping the API key out of the browser.</p>
+            <p><strong>Tested and shipped</strong><br>1,000+ automated tests (779 backend, 300 frontend) plus tsc and oxlint, deployed via multi-stage Docker build on Render. 97% skill match on a 15-input benchmark.</p>
+          </div>
+          <p class="project-note">“Four people in my building — a security guard, two waste collectors and a domestic worker — each picked a location and got matching jobs.”</p>
+          <div class="project-actions">
+            <a href="https://kelasa-mitra.onrender.com/" target="_blank" rel="noopener" class="text-link">Live demo ↗</a>
+            <a href="TODO_KELASA_REPO" target="_blank" rel="noopener" class="text-link">GitHub ↗</a>
+          </div>
+          <span class="project-badge">IBM BOBATHON · BUILD FOR BENGALURU · 2026</span>
+        </div>
+        <div class="visual kelasa">
+          <div class="voice-stack">
+            <div class="voice-label">SPOKEN INPUT</div>
+            <div class="waveform" aria-hidden="true"><i style="--i:0;--h:12px"></i><i style="--i:1;--h:22px"></i><i style="--i:2;--h:34px"></i><i style="--i:3;--h:18px"></i><i style="--i:4;--h:40px"></i><i style="--i:5;--h:26px"></i><i style="--i:6;--h:10px"></i><i style="--i:7;--h:30px"></i><i style="--i:8;--h:44px"></i><i style="--i:9;--h:20px"></i><i style="--i:10;--h:14px"></i><i style="--i:11;--h:36px"></i><i style="--i:12;--h:28px"></i><i style="--i:13;--h:8px"></i><i style="--i:14;--h:24px"></i><i style="--i:15;--h:42px"></i><i style="--i:16;--h:16px"></i><i style="--i:17;--h:32px"></i><i style="--i:18;--h:38px"></i><i style="--i:19;--h:12px"></i><i style="--i:20;--h:26px"></i><i style="--i:21;--h:18px"></i><i style="--i:22;--h:34px"></i><i style="--i:23;--h:10px"></i></div>
+            <div class="lang-row"><span>EN</span><p lang="en">“I want electrician work near Indiranagar”</p></div>
+            <div class="lang-row"><span>HI</span><p lang="hi">“मुझे इलेक्ट्रीशियन का काम चाहिए”</p></div>
+            <div class="lang-row"><span>KN</span><p lang="kn">“ನನಗೆ ಎಲೆಕ್ಟ್ರೀಷಿಯನ್ ಕೆಲಸ ಬೇಕು”</p></div>
+            <div class="voice-arrow" aria-hidden="true">↓</div>
+            <div class="match-row"><span>Electrician, Indiranagar</span><b>96%</b></div>
+            <div class="match-row"><span>Wireman, Koramangala</span><b>91%</b></div>
+            <div class="match-row"><span>Electrical helper, HSR</span><b>87%</b></div>
+            <div class="skill-gap">
+              <div class="skill-gap-label">SKILL GAP</div>
+              <div class="skill-gap-track"><i></i></div>
+              <div class="skill-gap-caption">Missing: wiring certification</div>
+            </div>
+            <small>VOICE-FIRST · THREE LANGUAGES · SKILL-GAP AWARE</small>
+          </div>
+        </div>
+      </article>
+
+      <article class="project reverse">
+        <div class="project-number">02</div>
+        <div class="project-copy">
+          <div class="meta">
+            <span>AGENTIC AI</span><span>RISK</span><span>PAYMENTS</span>
+          </div>
+          <h3>AgentShield</h3>
+          <p class="project-lead">
+            An AI-powered risk and authorization layer for agent-initiated payments, built for the Razorpay AI Buildathon.
+            It checks not only whether an action is authorized, but whether the transaction is behaviorally normal.
+          </p>
+          <div class="project-details">
+            <p><strong>Decision flow</strong><br>Natural-language authorization parsing + deterministic policy checks + behavioral risk analysis → ALLOW / STEP_UP / BLOCK.</p>
+            <p><strong>Human in the loop</strong><br>Suspicious or uncertain transactions can be escalated for verification instead of relying on a single opaque model decision.</p>
+            <p><strong>Prototype stack</strong><br>Groq intent parsing, Logistic Regression + StandardScaler, SQLite, Streamlit and Razorpay Test Mode execution.</p>
+            <p><strong>Controlled benchmark</strong><br>97.8% precision, 100% recall and F1 0.989 on a synthetic held-out benchmark; these figures are prototype benchmark results, not production performance.</p>
+          </div>
+          <div class="project-actions">
+            <a href="https://agentshield-ai.streamlit.app/" target="_blank" rel="noopener" class="text-link">Live demo ↗</a>
+            <a href="https://github.com/mridulcodes15/AgentShield" target="_blank" rel="noopener" class="text-link">GitHub ↗</a>
+          </div>
+          <span class="project-badge razorpay-badge">RAZORPAY AI BUILDATHON · SHORTLISTED FOR DEMO ROUND · 2026</span>
+        </div>
+        <div class="visual agent">
+          <div class="decision-stack">
+            <div class="agent-label">AUTHORIZATION REQUEST</div>
+            <div class="agent-rule"><span>01</span> Parse intent</div>
+            <div class="agent-rule"><span>02</span> Policy check</div>
+            <div class="agent-rule"><span>03</span> Behavioral risk</div>
+            <div class="agent-outcomes"><b>ALLOW</b><b>STEP_UP</b><b>BLOCK</b></div>
+            <small>EXPLAINABLE · ADAPTIVE · HUMAN-AWARE</small>
+          </div>
+        </div>
+      </article>
+
+      <article class="project">
+        <div class="project-number">03</div>
+        <div class="project-copy">
+          <div class="meta">
+            <span>COMPUTER VISION</span><span>FLASK</span><span>PYTHON</span>
+          </div>
+          <h3>Smart Face Attendance</h3>
+          <p class="project-lead">
+            A face-recognition attendance system with live recognition, subject-wise
+            tracking, duplicate prevention and downloadable attendance records.
+          </p>
+          <div class="project-details">
+            <p><strong>Built with</strong><br>Python, Flask, OpenCV, face_recognition and Excel-based records.</p>
+            <p><strong>Focus</strong><br>Turning a classroom workflow into a usable end-to-end prototype.</p>
+          </div>
+          <a href="#" class="text-link">Project details coming soon ↗</a>
+        </div>
+        <div class="visual faces">
+          <div class="face-grid">
+            <div><span>✓</span></div><div></div><div><span>✓</span></div>
+            <div></div><div><span>✓</span></div><div></div>
+          </div>
+          <div class="scan-line"></div>
+          <small>LIVE RECOGNITION</small>
+        </div>
+      </article>
+    </section>
+
+
+    <section class="section internship-section story-section" id="internship" data-chapter="INTERNSHIP">
+      <div class="section-heading">
+        <span>02</span>
+        <h2>Research internship.</h2>
+        <p>
+          This wasn’t a standalone portfolio project — it was a three-month research internship
+          where I worked on distributed LLM inference, infrastructure, benchmarking and documentation.
+        </p>
+      </div>
+
+      <div class="internship-hero">
+        <div class="internship-intro story-reveal">
+          <div class="meta">
+            <span>MAY–JULY 2026</span>
+            <span>AI & ML RESEARCH</span>
+            <span>DISTRIBUTED COMPUTING</span>
+          </div>
+
+          <h3>LLM Research Intern</h3>
+          <p class="internship-org">AI & ML Research Division · Smt. Indira Gandhi College of Engineering</p>
+
+          <div class="internship-role">
+            <span>ROLE</span>
+            <strong>Vice Group Leader & Lead Documentation</strong>
+          </div>
+
+          <p class="internship-summary">
+            I worked on distributed CPU-based inference for smaller language models using Ray,
+            with the goal of understanding how multi-node execution on ordinary desktop systems
+            compared with single-node baselines.
+          </p>
+        </div>
+
+        <div class="internship-system story-reveal" aria-label="Research workflow">
+          <div class="system-title">WHAT THE RESEARCH PIPELINE LOOKED LIKE</div>
+
+          <div class="node-row">
+            <div class="node-card">NODE 01<small>CPU</small></div>
+            <div class="node-card">NODE 02<small>CPU</small></div>
+            <div class="node-card">NODE 03<small>CPU</small></div>
+            <div class="node-card">NODE 04<small>CPU</small></div>
+          </div>
+
+          <div class="system-arrow">↓</div>
+          <div class="ray-core">RAY CLUSTER</div>
+          <div class="system-arrow">↓</div>
+
+          <div class="model-row">
+            <span>GPT-2</span>
+            <span>Phi-2</span>
+            <span>Qwen 0.5B</span>
+            <span>TinyLlama</span>
+          </div>
+
+          <div class="metric-row">
+            <span>LATENCY</span>
+            <span>THROUGHPUT</span>
+            <span>SCALABILITY</span>
+            <span>OUTPUT QUALITY</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="internship-work">
+        <article class="internship-item story-reveal">
+          <span class="internship-index">01</span>
+          <h4>Built the multi-node environment</h4>
+          <p>
+            Configured Linux-based systems, SSL setup and multi-node connectivity, then deployed
+            the Ray cluster used for distributed CPU inference experiments.
+          </p>
+        </article>
+
+        <article class="internship-item story-reveal">
+          <span class="internship-index">02</span>
+          <h4>Benchmarked multiple language models</h4>
+          <p>
+            Compared GPT-2, Microsoft Phi-2, Qwen 0.5B and TinyLlama across single-node and
+            distributed runs, focusing on latency, throughput, scalability and output quality.
+          </p>
+        </article>
+
+        <article class="internship-item story-reveal">
+          <span class="internship-index">03</span>
+          <h4>Tested worker configurations</h4>
+          <p>
+            Evaluated different worker counts and recorded throughput, latency, speedup,
+            efficiency and computational-resource utilisation during inference.
+          </p>
+        </article>
+
+        <article class="internship-item story-reveal">
+          <span class="internship-index">04</span>
+          <h4>Worked on dataset & fine-tuning experiments</h4>
+          <p>
+            Helped build dataset pipelines and carried out model fine-tuning experiments using
+            a Wikipedia corpus as part of the research workflow.
+          </p>
+        </article>
+
+        <article class="internship-item story-reveal">
+          <span class="internship-index">05</span>
+          <h4>Owned the technical documentation</h4>
+          <p>
+            Maintained methodology, observations, results and daily progress documentation so
+            experiments could be reproduced and understood by the rest of the team.
+          </p>
+        </article>
+
+        <article class="internship-item story-reveal">
+          <span class="internship-index">06</span>
+          <h4>Coordinated as Vice Group Leader</h4>
+          <p>
+            Supported team coordination alongside hands-on experimentation, debugging and
+            research communication throughout the internship.
+          </p>
+        </article>
+      </div>
+
+      <div class="internship-stack story-reveal">
+        <span>PYTHON</span>
+        <span>PYTORCH</span>
+        <span>RAY</span>
+        <span>LINUX</span>
+        <span>HUGGING FACE</span>
+        <span>DISTRIBUTED COMPUTING</span>
+        <span>KUBERNETES EXPOSURE</span>
+      </div>
+    </section>
+
+    <section class="section story-section" id="research" data-chapter="RESEARCH">
+      <div class="section-heading">
+        <span>03</span>
+        <h2>Published research.</h2>
+        <p>First-author work, peer-reviewed and indexed.</p>
+      </div>
+
+      <div class="project-details research-details story-reveal">
+        <p><strong>Paper</strong><br>Smart Attendance System Using Facial Recognition. IRJIET, Vol. 10, Issue 4, April 2026. First author.</p>
+        <p><strong>Contribution</strong><br>Designed and evaluated the real-time system behind the attendance application, including timetable-aware subject mapping and anti-spoofing.</p>
+        <p><strong>Results</strong><br>97.8% face detection and 95.4% recognition accuracy across 30 students.</p>
+        <p><strong>Link</strong><br><a href="https://irjiet.com/common_src/article_file/IRJIET1040221776228130.pdf" target="_blank" rel="noopener" class="text-link">Read the paper ↗</a></p>
+      </div>
+    </section>
+
+    <section class="section experience story-section" id="experience" data-chapter="EXPERIENCE">
+      <div class="section-heading">
+        <span>04</span>
+        <h2>Leadership & involvement.</h2>
+      </div>
+
+      <div class="timeline">
+
+
+        <div class="timeline-row">
+          <div class="timeline-year">2026</div>
+          <div>
+            <h3>Techfest, IIT Bombay — 30th Edition</h3>
+            <p>Representing and promoting Techfest activities through campus outreach, communication and student engagement.</p>
+          </div>
+          <div class="role">Campus Ambassador</div>
+        </div>
+
+        <div class="timeline-row">
+          <div class="timeline-year">2026</div>
+          <div>
+            <h3>Ad Astra — Department Club</h3>
+            <p>Documentation, event coordination and supporting departmental activities.</p>
+          </div>
+          <div class="role">Student Coordinator</div>
+        </div>
+
+        <div class="timeline-row">
+          <div class="timeline-year">ONGOING</div>
+          <div>
+            <h3>Hackathons & Product Builds</h3>
+            <p>Building under constraints, pitching ideas, designing flows and turning rough concepts into demonstrable prototypes.</p>
+          </div>
+          <div class="role">AI / ML<br>Product Prototyping</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section about story-section" id="about" data-chapter="ABOUT">
+      <div class="about-number">05</div>
+      <div class="about-grid">
+        <h2>
+          I like the point where<br>
+          <em>“interesting idea”</em><br>
+          becomes something real.
+        </h2>
+        <div class="about-copy">
+          <p>
+            I’m currently studying Computer Science with a focus on AI/ML. Most of the
+            projects I enjoy start with a practical question: can this be detected,
+            automated, measured or made safer?
+          </p>
+          <p>
+            I’ve worked on computer vision, small language models, distributed inference,
+            AI-safety prototypes and hackathon builds. I’m especially interested in work
+            where technical depth meets a clear user problem.
+          </p>
+          <p class="tiny-note">Currently exploring: Python for DSA · ML foundations · AI systems · stronger product engineering.</p>
+          <div class="about-signature">MRIDUL PARADKAR <span>↗ always building something</span></div>
+        </div>
+        <div class="credentials">
+          <div class="credential">
+            <span>EDUCATION</span>
+            <div>
+              <p>B.E. Computer Science (AI &amp; ML), University of Mumbai</p>
+              <p class="credential-sub">Smt. Indira Gandhi College of Engineering, Navi Mumbai · 2024–2028</p>
+              <p class="credential-sub">CGPA 8.32 / 10</p>
+            </div>
+          </div>
+          <div class="credential">
+            <span>CERTIFICATIONS</span>
+            <div>
+              <p>Google AI Essentials — Google</p>
+              <p>Google Prompting Essentials — Google</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact story-section" id="contact" data-chapter="CONTACT">
+      <div>
+        <span class="eyebrow">LET'S BUILD SOMETHING USEFUL.</span>
+        <h2>Have an internship,<br>research idea or project?</h2>
+      </div>
+      <div class="contact-links">
+        <a href="mailto:mridulparadkar.work@gmail.com">Email ↗<small>mridulparadkar.work@gmail.com</small></a>
+        <a href="https://www.linkedin.com/in/mridul-paradkar-90260b3b5" target="_blank" rel="noopener">LinkedIn ↗<small>/mridul-paradkar-90260b3b5</small></a>
+        <a href="https://github.com/mridulcodes15" target="_blank" rel="noopener">GitHub ↗<small>@mridulcodes15</small></a>
+        <a href="/resume.pdf" target="_blank" rel="noopener">Résumé ↗<small>PDF · updated 2026</small></a>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <span>© <span id="year"></span> Mridul Paradkar</span>
+    <span>Designed to feel human.</span>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
